@@ -1,4 +1,5 @@
 # 开发流程：
-每一个开发者建立自己的Branch，开发并测试通过的代码MERGE到MASTER。
+* 当前开发分支为k12e_0.1.1,该版本基于MOODLE_32_STABLE.
+* http://<k12eee>:81/总是部署最新的开发分支，开发者可基于此网站进行测试。
 # 问题反馈：
 Sean Wang, Email:wxwok@qq.com
